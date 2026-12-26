@@ -1,0 +1,14 @@
+GenericEntity : "{78ED4FEF62BBA728}Prefabs/Items/Equipment/Watches/Watch_SandY184A.et" {
+ ID "508AB2013EEE1E00"
+ components {
+  InventoryItemComponent "{5222EB4D0C73006B}" {
+   Attributes SCR_ItemAttributeCollection "{5222EB4D0A2B466B}" {
+    ItemDisplayName UIInfo "{5222EB4D07D865FA}" {
+     Name "BFA Standard Watch - Cinder"
+     Description "Carry this watch to raise the Cinder standard. Recover it from a fallen bearer to take over."
+     Icon "{A899BBDC8A2D6DA8}Assets/BFAStandard/Icon_Cinder.edds"
+    }
+   }
+  }
+ }
+}

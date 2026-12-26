@@ -1,0 +1,39 @@
+GenericEntity {
+ ID "69B1769024C4FEAC"
+ components {
+  Hierarchy "{69B1769024C4FEAD}" {
+  }
+ }
+ {
+  GenericEntity {
+   ID "6B8A414E46B4C719"
+   components {
+    Hierarchy "{6B8A414E46B4C71A}" {
+    }
+    MeshObject "{6B8A414E46B4C71B}" {
+     Object "{50278059C2F912D1}Assets/Weapons/Rifles/Styag/GuardStyag_Base.xob"
+     InheritVisibility 1
+    }
+   }
+   coords 0 0.133885 0.000262
+  }
+  GenericEntity : "{AE09DA7896F9DB37}Prefabs/Props/Fabric/Flags/Flag_1_2.et" {
+   ID "6B8A414E46B4C71C"
+   components {
+    MeshObject "{52AE82368499B365}" {
+     InheritVisibility 1
+     Materials {
+      MaterialAssignClass "{6B8A414E46B4C71D}" {
+       SourceMaterial "Flag_1_2"
+       AssignedMaterial "{59790C31FCBA319D}Assets/BFAStandard/Dog.emat"
+      }
+     }
+    }
+   }
+   coords 0 1.484425 -0.000276
+  }
+ }
+}
+
+
+

@@ -1,0 +1,65 @@
+SCR_FactionManager FlagFactions : "{589540B35EBA8CDC}Prefabs/MP/Managers/Factions/FactionManager_USxUSSR.et" {
+ coords 128 1 128
+}
+SCR_BaseGameMode FlagMode : "{1B76F75A3175E85C}Prefabs/MP/Modes/Plain/GameMode_Plain.et" {
+ coords 128 1 128
+}
+GenericEntity BFA_Arsenal : "{BE99D77D1155B127}Prefabs/Props/Military/Arsenal/ArsenalBoxes/US/ArsenalBox_US.et" {
+ coords 138 1 135
+}
+SCR_ChimeraCharacter BFA_Falcon : "{D86EA8ED44F2C68A}Prefabs/BFAStandard/Bearer_Falcon.et" {
+ coords 140 1 135
+}
+GenericEntity Pole_Admec : "{222D07A54802DD5F}Prefabs/BFAStandard/Visuals/Pole_Admec.et" {
+ coords 126.00 1.709 137
+ angleY 90
+}
+GenericEntity Pole_Arrow : "{2421FB5942E5C481}Prefabs/BFAStandard/Visuals/Pole_Arrow.et" {
+ coords 128.35 1.709 137
+ angleY 90
+}
+GenericEntity Pole_Bastion : "{CC51DE73FCC4552A}Prefabs/BFAStandard/Visuals/Pole_Bastion.et" {
+ coords 130.70 1.709 137
+ angleY 90
+}
+GenericEntity Pole_Cinder : "{681915844250BB8E}Prefabs/BFAStandard/Visuals/Pole_Cinder.et" {
+ coords 133.05 1.709 137
+ angleY 90
+}
+GenericEntity Pole_Dog : "{DF0B1F766EF2716B}Prefabs/BFAStandard/Visuals/Pole_Dog.et" {
+ coords 135.40 1.709 137
+ angleY 90
+}
+GenericEntity Pole_Errant : "{841E282C5111C373}Prefabs/BFAStandard/Visuals/Pole_Errant.et" {
+ coords 137.75 1.709 137
+ angleY 90
+}
+GenericEntity Pole_Falcon : "{694BA3D2D1274D73}Prefabs/BFAStandard/Visuals/Pole_Falcon.et" {
+ coords 140.10 1.709 137
+ angleY 90
+}
+GenericEntity Pole_Green : "{E8A7231A3A92E19B}Prefabs/BFAStandard/Visuals/Pole_Green.et" {
+ coords 142.45 1.709 137
+ angleY 90
+}
+GenericEntity Pole_Hammer : "{BC2606E290805F0D}Prefabs/BFAStandard/Visuals/Pole_Hammer.et" {
+ coords 144.80 1.709 137
+ angleY 90
+}
+GenericEntity Pole_HQ : "{1782EC68D73B1B51}Prefabs/BFAStandard/Visuals/Pole_HQ.et" {
+ coords 147.15 1.709 137
+ angleY 90
+}
+GenericEntity Pole_Red : "{C0AA230384FB36D4}Prefabs/BFAStandard/Visuals/Pole_Red.et" {
+ coords 149.50 1.709 137
+ angleY 90
+}
+SCR_LoadoutManager FlagLoadouts : "{97EF4C1A41F63DDB}Prefabs/MP/Managers/Loadouts/LoadoutManager_USxUSSR.et" {
+ coords 128 1 128
+}
+SCR_SpawnPoint FlagSpawn : "{5A2220DD0C16958B}Prefabs/MP/Spawning/SpawnPoint_US.et" {
+ coords 138 1.1 131
+}
+
+
+

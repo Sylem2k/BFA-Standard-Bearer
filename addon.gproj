@@ -1,0 +1,8 @@
+GameProject {
+ ID "BFACarry"
+ GUID "6B8A414E46B4C712"
+ TITLE "BFA Standard Bearer"
+ Dependencies {
+  "58D0FB3206B6F859" "628EFC16F2F17EF8"
+ }
+}
