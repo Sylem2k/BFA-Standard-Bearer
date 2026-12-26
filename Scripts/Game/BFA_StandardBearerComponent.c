@@ -14,7 +14,8 @@ class BFA_StandardBearerComponent : ScriptComponent
   "{7F92A076A17F308D}Prefabs/BFAStandard/Standard_Green.et",
   "{00218FEC4D4C7702}Prefabs/BFAStandard/Standard_Hammer.et",
   "{D06A83AE77F1482F}Prefabs/BFAStandard/Standard_HQ.et",
-  "{999EBB005113AD1E}Prefabs/BFAStandard/Standard_Red.et"
+  "{999EBB005113AD1E}Prefabs/BFAStandard/Standard_Red.et",
+  "{A05FA441A591C8D3}Prefabs/BFAStandard/Standard_BFA.et"
  };
  protected static ref array<ResourceName> s_Visuals = {
   "{222D07A54802DD5F}Prefabs/BFAStandard/Visuals/Pole_Admec.et",
@@ -27,7 +28,8 @@ class BFA_StandardBearerComponent : ScriptComponent
   "{E8A7231A3A92E19B}Prefabs/BFAStandard/Visuals/Pole_Green.et",
   "{BC2606E290805F0D}Prefabs/BFAStandard/Visuals/Pole_Hammer.et",
   "{1782EC68D73B1B51}Prefabs/BFAStandard/Visuals/Pole_HQ.et",
-  "{C0AA230384FB36D4}Prefabs/BFAStandard/Visuals/Pole_Red.et"
+  "{C0AA230384FB36D4}Prefabs/BFAStandard/Visuals/Pole_Red.et",
+  "{E96BE7190D21C712}Prefabs/BFAStandard/Visuals/Pole_BFA.et"
  };
  [Attribute("0 0 0", UIWidgets.Coords, "Local grip offset")]
  protected vector m_Grip;
